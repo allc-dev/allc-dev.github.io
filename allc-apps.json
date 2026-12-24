@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "apps": [
+    {"id": "dev.allc.a_chess_time", "name": "ChessTime", "category": "chess", "listed": true},
+    {"id": "dev.allc.a_counter", "name": "MultiCounter", "category": "daily", "listed": true},
+    {"id": "dev.allc.a_focus_time", "name": "Focodoro", "category": "focus", "listed": true},
+    {"id": "dev.allc.a_bible", "name": "Bíblia", "category": "faith", "listed": true, "languages": ["pt"]},
+    {"id": "dev.allc.a_clock", "name": "ExacTime", "category": "focus", "listed": true},
+    {"id": "dev.allc.a_pet", "name": "Petlog", "category": "daily", "listed": true},
+    {"id": "dev.allc.a_book", "name": "BookQuest", "category": "faith", "listed": true, "languages": ["pt"]},
+    {"id": "dev.allc.a_mood_time", "name": "Serena", "category": "wellbeing", "listed": true},
+    {"id": "dev.allc.a_habit_time", "name": "Habitus", "category": "wellbeing", "listed": true},
+    {"id": "dev.allc.a_noise_time", "name": "Quietude", "category": "wellbeing", "listed": true},
+    {"id": "dev.allc.a_mind_time", "name": "Nexus", "category": "focus", "listed": true},
+    {"id": "dev.allc.a_market", "name": "Mercatus", "category": "daily", "listed": false},
+    {"id": "dev.allc.a_chess_review", "name": "ChessReview", "category": "chess", "listed": false}
+  ]
+}
